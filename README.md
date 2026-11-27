@@ -29,10 +29,6 @@ Dashboard on 96,476 delivered e-commerce orders: 37.8% of 1-star orders were lat
 - **BPMN Diagram Generation Agent** — multi-agent app that turns text into BPMN diagrams (LangGraph, FastAPI). [Repo](#)
 - **Restaurant Sentiment Analysis** — NLP classifier with MLflow tracking. [Repo](https://github.com/PigStep/Restourant-Sentimental-Analys-ML-based) · [MLflow](https://dagshub.com/PigStep/Restourant-Sentimental-Analys-ML-based.mlflow/)
 
-## Experience
-
-Junior ML Engineer, Evidantix (Aug 2025 – Jan 2026): data layer and SQL queries (DuckDB) for an internal AI onboarding system.
-
 ## Stack
 
 **Analytics:** SQL (PostgreSQL, MySQL, DuckDB), Python (pandas, NumPy, SciPy, scikit-learn), statistics (bootstrap, permutation tests, survival analysis)
